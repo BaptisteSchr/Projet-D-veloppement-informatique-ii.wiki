@@ -17,7 +17,9 @@
 
 - **Outil :** Claude Sonnet 5.5 (Anthropic), utilisé le 18/10/2026.
 - **Préparation des échanges avec la cliente :** l’IA a aidé à la reformulation de certains messages envoyés à Mme Delhaye et à analyser ses réponses.
-- **Rédaction et mise en forme :** aide à la reformulation de certaines phrases pour gagner en clarté et optimisation de la mise en page Markdown du cahier des charges.
+- **Rédaction :** aide à la reformulation de certaines phrases pour gagner en clarté.
+- **Mise en forme :** optimisation de la mise en page Markdown du cahier des charges sur base de la Template donnée sur le Moodle du cours.
+- **Correction linguistique :** vérification et correction des potentielles fautes d'orthographe et de grammaire.
 
 ## Conventions d’identification
 
