@@ -602,4 +602,4 @@ La cliente n’est pas développeuse et ne veut pas rester bloquée en plein cam
 
 ## Annexe B - Transcript complet des échanges
 
-[Échange complet avec la cliente](https://oui.ephec.be/c/d15d0a8d-9e44-421f-9af2-68d15f94acf3)
+[Échange complet avec la cliente](https://oui.ephec.be/s/f63b434e-a23e-4215-b233-180526db03a9)
